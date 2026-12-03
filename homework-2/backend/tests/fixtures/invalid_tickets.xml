@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tickets>
+  <ticket>
+    <customer_id>MIX-1000</customer_id>
+    <customer_email>dana.okafor0@example.com</customer_email>
+    <customer_name>Dana Okafor</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset. The login page says invalid credentials.</description>
+    <status>new</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags><tag>mobile</tag></tags>
+    <metadata><source>web_form</source><browser>Chrome 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>MIX-1001</customer_id>
+    <customer_email>george.tanaka1@example.com</customer_email>
+    <customer_name>George Tanaka</customer_name>
+    <subject>2FA code not arriving</subject>
+    <description>The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.</description>
+    <status>new</status>
+    <tags></tags>
+    <metadata><source>phone</source><browser>Safari 18</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>MIX-1002</customer_id>
+    <customer_email>chen.kowalski2@example.com</customer_email>
+    <customer_name>Chen Kowalski</customer_name>
+    <subject>Password reset link expired</subject>
+    <description>The password reset link in the email expires immediately when I click it.</description>
+    <status>new</status>
+    <tags></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>MIX-1000</customer_id>
+    <customer_email>not-an-email</customer_email>
+    <customer_name>Dana Okafor</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset. The login page says invalid credentials.</description>
+    <status>new</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags><tag>mobile</tag></tags>
+    <metadata><source>web_form</source><browser>Chrome 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>MIX-1001</customer_id>
+    <customer_email>george.tanaka1@example.com</customer_email>
+    <customer_name>George Tanaka</customer_name>
+    <description>short</description>
+    <status>new</status>
+    <tags></tags>
+    <metadata><source>phone</source><browser>Safari 18</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>BAD-3</customer_id>
+    <customer_email>chen.kowalski2@example.com</customer_email>
+    <customer_name>Chen Kowalski</customer_name>
+    <subject>Password reset link expired</subject>
+    <description>The password reset link in the email expires immediately when I click it.</description>
+    <status>pending</status>
+    <tags></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+</tickets>

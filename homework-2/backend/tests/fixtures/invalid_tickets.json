@@ -1,0 +1,96 @@
+[
+  {
+    "customer_id": "MIX-1000",
+    "customer_email": "dana.okafor0@example.com",
+    "customer_name": "Dana Okafor",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset. The login page says invalid credentials.",
+    "status": "new",
+    "assigned_to": "agent.lopez",
+    "tags": [
+      "mobile"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "MIX-1001",
+    "customer_email": "george.tanaka1@example.com",
+    "customer_name": "George Tanaka",
+    "subject": "2FA code not arriving",
+    "description": "The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "MIX-1002",
+    "customer_email": "chen.kowalski2@example.com",
+    "customer_name": "Chen Kowalski",
+    "subject": "Password reset link expired",
+    "description": "The password reset link in the email expires immediately when I click it.",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "MIX-1000",
+    "customer_email": "not-an-email",
+    "customer_name": "Dana Okafor",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset. The login page says invalid credentials.",
+    "status": "new",
+    "assigned_to": "agent.lopez",
+    "tags": [
+      "mobile"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "MIX-1001",
+    "customer_email": "george.tanaka1@example.com",
+    "customer_name": "George Tanaka",
+    "subject": "",
+    "description": "short",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "BAD-3",
+    "customer_email": "chen.kowalski2@example.com",
+    "customer_name": "Chen Kowalski",
+    "subject": "Password reset link expired",
+    "description": "The password reset link in the email expires immediately when I click it.",
+    "status": "pending",
+    "assigned_to": null,
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "desktop"
+    }
+  }
+]
