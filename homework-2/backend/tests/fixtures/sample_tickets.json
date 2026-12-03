@@ -1,0 +1,344 @@
+[
+  {
+    "customer_id": "JSON-1000",
+    "customer_email": "alice.kowalski0@example.com",
+    "customer_name": "Alice Kowalski",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset. The login page says invalid credentials.",
+    "status": "new",
+    "assigned_to": "agent.kim",
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "JSON-1001",
+    "customer_email": "dana.brown1@example.com",
+    "customer_name": "Dana Brown",
+    "subject": "2FA code not arriving",
+    "description": "The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.",
+    "status": "new",
+    "assigned_to": "agent.patel",
+    "tags": [
+      "mobile",
+      "eu"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "JSON-1002",
+    "customer_email": "hana.tanaka2@example.com",
+    "customer_name": "Hana Tanaka",
+    "subject": "Password reset link expired",
+    "description": "The password reset link in the email expires immediately when I click it.",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Edge 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "JSON-1003",
+    "customer_email": "george.rossi3@example.com",
+    "customer_name": "George Rossi",
+    "subject": "App crashes on startup",
+    "description": "The mobile app crashes on startup with an error since the last update. Production down for our team, critical.",
+    "status": "waiting_customer",
+    "assigned_to": null,
+    "tags": [
+      "mobile",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "JSON-1004",
+    "customer_email": "fatima.nguyen4@example.com",
+    "customer_name": "Fatima Nguyen",
+    "subject": "Sync timeout",
+    "description": "Data sync keeps failing with a timeout error after 30 seconds. This is blocking our work.",
+    "status": "new",
+    "assigned_to": "agent.patel",
+    "tags": [
+      "web",
+      "trial"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Firefox 133",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "JSON-1005",
+    "customer_email": "george.tanaka5@example.com",
+    "customer_name": "George Tanaka",
+    "subject": "Dashboard very slow",
+    "description": "The reports page is slow and sometimes shows a 502 error when loading.",
+    "status": "closed",
+    "assigned_to": "agent.kim",
+    "tags": [
+      "web",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Firefox 133",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "JSON-1006",
+    "customer_email": "lena.ivanova6@example.com",
+    "customer_name": "Lena Ivanova",
+    "subject": "Double charged this month",
+    "description": "I was double charged for my subscription this month. Please issue a refund asap.",
+    "status": "resolved",
+    "assigned_to": "agent.patel",
+    "tags": [],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "JSON-1007",
+    "customer_email": "ivan.tanaka7@example.com",
+    "customer_name": "Ivan Tanaka",
+    "subject": "Need invoice with VAT",
+    "description": "Could you send an invoice with our VAT number for the last payment?",
+    "status": "closed",
+    "assigned_to": "agent.kim",
+    "tags": [
+      "eu",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Edge 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "JSON-1008",
+    "customer_email": "kenji.garcia8@example.com",
+    "customer_name": "Kenji Garcia",
+    "subject": "Question about pricing plan",
+    "description": "What is the price difference between the team plan and the business plan?",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [
+      "web",
+      "eu"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "JSON-1009",
+    "customer_email": "ivan.tanaka9@example.com",
+    "customer_name": "Ivan Tanaka",
+    "subject": "Dark mode please",
+    "description": "Feature request: it would be nice to have dark mode in the web app. Just a suggestion.",
+    "status": "waiting_customer",
+    "assigned_to": "agent.patel",
+    "tags": [
+      "trial",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "JSON-1010",
+    "customer_email": "dana.ivanova10@example.com",
+    "customer_name": "Dana Ivanova",
+    "subject": "Slack integration",
+    "description": "Please add integration with Slack so we get notified about new replies.",
+    "status": "waiting_customer",
+    "assigned_to": "agent.kim",
+    "tags": [
+      "trial",
+      "vip"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "JSON-1011",
+    "customer_email": "lena.kowalski11@example.com",
+    "customer_name": "Lena Kowalski",
+    "subject": "Export to Excel",
+    "description": "It would help a lot if you could add support for exporting reports to Excel.",
+    "status": "new",
+    "assigned_to": "agent.patel",
+    "tags": [
+      "vip",
+      "web"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Firefox 133",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "JSON-1012",
+    "customer_email": "bob.tanaka12@example.com",
+    "customer_name": "Bob Tanaka",
+    "subject": "Bug: date filter ignores timezone",
+    "description": "Steps to reproduce: 1. open reports 2. set date filter. Expected result: local time. Actual result: UTC.",
+    "status": "new",
+    "assigned_to": "agent.kim",
+    "tags": [],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "JSON-1013",
+    "customer_email": "lena.smith13@example.com",
+    "customer_name": "Lena Smith",
+    "subject": "Regression in CSV export",
+    "description": "Regression since v2.3. Steps to reproduce: export any report. Expected behavior: commas escaped. Minor issue.",
+    "status": "new",
+    "assigned_to": "agent.kim",
+    "tags": [
+      "mobile"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "JSON-1014",
+    "customer_email": "bob.kowalski14@example.com",
+    "customer_name": "Bob Kowalski",
+    "subject": "Cosmetic glitch in header",
+    "description": "Small cosmetic glitch: logo overlaps menu. To reproduce, resize the window below 800px.",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [
+      "vip",
+      "web"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Firefox 133",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "JSON-1015",
+    "customer_email": "lena.nguyen15@example.com",
+    "customer_name": "Lena Nguyen",
+    "subject": "General question",
+    "description": "Hello, I just wanted to say thank you for the help last week with our onboarding.",
+    "status": "waiting_customer",
+    "assigned_to": null,
+    "tags": [
+      "trial"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Firefox 133",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "JSON-1016",
+    "customer_email": "alice.smith16@example.com",
+    "customer_name": "Alice Smith",
+    "subject": "Partnership inquiry",
+    "description": "We would like to discuss a partnership opportunity with your company team.",
+    "status": "new",
+    "assigned_to": "agent.patel",
+    "tags": [
+      "enterprise",
+      "vip"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "JSON-1017",
+    "customer_email": "alice.okafor17@example.com",
+    "customer_name": "Alice Okafor",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset. The login page says invalid credentials.",
+    "status": "in_progress",
+    "assigned_to": "agent.patel",
+    "tags": [
+      "enterprise",
+      "vip"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Edge 131",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "JSON-1018",
+    "customer_email": "lena.nguyen18@example.com",
+    "customer_name": "Lena Nguyen",
+    "subject": "2FA code not arriving",
+    "description": "The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.",
+    "status": "in_progress",
+    "assigned_to": null,
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "JSON-1019",
+    "customer_email": "hana.nguyen19@example.com",
+    "customer_name": "Hana Nguyen",
+    "subject": "Password reset link expired",
+    "description": "The password reset link in the email expires immediately when I click it.",
+    "status": "waiting_customer",
+    "assigned_to": "agent.patel",
+    "tags": [
+      "eu"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "desktop"
+    }
+  }
+]

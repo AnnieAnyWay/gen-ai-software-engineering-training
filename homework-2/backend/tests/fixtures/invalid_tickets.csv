@@ -1,0 +1,7 @@
+customer_id,customer_email,customer_name,subject,description,status,assigned_to,tags,metadata_source,metadata_browser,metadata_device_type
+MIX-1000,dana.okafor0@example.com,Dana Okafor,Can't access my account,I can't access my account after the password reset. The login page says invalid credentials.,new,agent.lopez,mobile,web_form,Chrome 131,desktop
+MIX-1001,george.tanaka1@example.com,George Tanaka,2FA code not arriving,"The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.",new,,,phone,Safari 18,mobile
+MIX-1002,chen.kowalski2@example.com,Chen Kowalski,Password reset link expired,The password reset link in the email expires immediately when I click it.,new,,,api,Safari 18,desktop
+MIX-1000,not-an-email,Dana Okafor,Can't access my account,I can't access my account after the password reset. The login page says invalid credentials.,new,agent.lopez,mobile,web_form,Chrome 131,desktop
+MIX-1001,george.tanaka1@example.com,George Tanaka,,short,new,,,phone,Safari 18,mobile
+BAD-3,chen.kowalski2@example.com,Chen Kowalski,Password reset link expired,The password reset link in the email expires immediately when I click it.,pending,,,api,Safari 18,desktop

@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tickets>
+  <ticket>
+    <customer_id>XML-1000</customer_id>
+    <customer_email>dana.brown0@example.com</customer_email>
+    <customer_name>Dana Brown</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset. The login page says invalid credentials.</description>
+    <status>waiting_customer</status>
+    <tags><tag>trial</tag></tags>
+    <metadata><source>chat</source><browser>Chrome 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1001</customer_id>
+    <customer_email>alice.ivanova1@example.com</customer_email>
+    <customer_name>Alice Ivanova</customer_name>
+    <subject>2FA code not arriving</subject>
+    <description>The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.</description>
+    <status>new</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags></tags>
+    <metadata><source>email</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1002</customer_id>
+    <customer_email>ivan.ivanova2@example.com</customer_email>
+    <customer_name>Ivan Ivanova</customer_name>
+    <subject>Password reset link expired</subject>
+    <description>The password reset link in the email expires immediately when I click it.</description>
+    <status>in_progress</status>
+    <tags></tags>
+    <metadata><source>email</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1003</customer_id>
+    <customer_email>alice.kowalski3@example.com</customer_email>
+    <customer_name>Alice Kowalski</customer_name>
+    <subject>App crashes on startup</subject>
+    <description>The mobile app crashes on startup with an error since the last update. Production down for our team, critical.</description>
+    <status>new</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags></tags>
+    <metadata><source>api</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1004</customer_id>
+    <customer_email>hana.brown4@example.com</customer_email>
+    <customer_name>Hana Brown</customer_name>
+    <subject>Sync timeout</subject>
+    <description>Data sync keeps failing with a timeout error after 30 seconds. This is blocking our work.</description>
+    <status>resolved</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags><tag>eu</tag><tag>enterprise</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1005</customer_id>
+    <customer_email>fatima.kowalski5@example.com</customer_email>
+    <customer_name>Fatima Kowalski</customer_name>
+    <subject>Dashboard very slow</subject>
+    <description>The reports page is slow and sometimes shows a 502 error when loading.</description>
+    <status>new</status>
+    <tags><tag>mobile</tag></tags>
+    <metadata><source>api</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1006</customer_id>
+    <customer_email>eli.rossi6@example.com</customer_email>
+    <customer_name>Eli Rossi</customer_name>
+    <subject>Double charged this month</subject>
+    <description>I was double charged for my subscription this month. Please issue a refund asap.</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags><tag>web</tag><tag>trial</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1007</customer_id>
+    <customer_email>dana.muller7@example.com</customer_email>
+    <customer_name>Dana Müller</customer_name>
+    <subject>Need invoice with VAT</subject>
+    <description>Could you send an invoice with our VAT number for the last payment?</description>
+    <status>resolved</status>
+    <tags><tag>trial</tag></tags>
+    <metadata><source>email</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1008</customer_id>
+    <customer_email>julia.brown8@example.com</customer_email>
+    <customer_name>Julia Brown</customer_name>
+    <subject>Question about pricing plan</subject>
+    <description>What is the price difference between the team plan and the business plan?</description>
+    <status>new</status>
+    <tags><tag>trial</tag><tag>web</tag></tags>
+    <metadata><source>api</source><browser>Chrome 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1009</customer_id>
+    <customer_email>hana.ivanova9@example.com</customer_email>
+    <customer_name>Hana Ivanova</customer_name>
+    <subject>Dark mode please</subject>
+    <description>Feature request: it would be nice to have dark mode in the web app. Just a suggestion.</description>
+    <status>new</status>
+    <assigned_to>agent.kim</assigned_to>
+    <tags></tags>
+    <metadata><source>chat</source><browser>Firefox 133</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1010</customer_id>
+    <customer_email>eli.rossi10@example.com</customer_email>
+    <customer_name>Eli Rossi</customer_name>
+    <subject>Slack integration</subject>
+    <description>Please add integration with Slack so we get notified about new replies.</description>
+    <status>closed</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags></tags>
+    <metadata><source>web_form</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1011</customer_id>
+    <customer_email>lena.brown11@example.com</customer_email>
+    <customer_name>Lena Brown</customer_name>
+    <subject>Export to Excel</subject>
+    <description>It would help a lot if you could add support for exporting reports to Excel.</description>
+    <status>new</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags><tag>trial</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1012</customer_id>
+    <customer_email>alice.kowalski12@example.com</customer_email>
+    <customer_name>Alice Kowalski</customer_name>
+    <subject>Bug: date filter ignores timezone</subject>
+    <description>Steps to reproduce: 1. open reports 2. set date filter. Expected result: local time. Actual result: UTC.</description>
+    <status>new</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags><tag>vip</tag><tag>mobile</tag></tags>
+    <metadata><source>chat</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1013</customer_id>
+    <customer_email>eli.nguyen13@example.com</customer_email>
+    <customer_name>Eli Nguyen</customer_name>
+    <subject>Regression in CSV export</subject>
+    <description>Regression since v2.3. Steps to reproduce: export any report. Expected behavior: commas escaped. Minor issue.</description>
+    <status>resolved</status>
+    <tags><tag>web</tag></tags>
+    <metadata><source>api</source><browser>Firefox 133</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1014</customer_id>
+    <customer_email>george.ivanova14@example.com</customer_email>
+    <customer_name>George Ivanova</customer_name>
+    <subject>Cosmetic glitch in header</subject>
+    <description>Small cosmetic glitch: logo overlaps menu. To reproduce, resize the window below 800px.</description>
+    <status>closed</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags><tag>enterprise</tag></tags>
+    <metadata><source>phone</source><browser>Chrome 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1015</customer_id>
+    <customer_email>ivan.okafor15@example.com</customer_email>
+    <customer_name>Ivan Okafor</customer_name>
+    <subject>General question</subject>
+    <description>Hello, I just wanted to say thank you for the help last week with our onboarding.</description>
+    <status>in_progress</status>
+    <tags><tag>eu</tag></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1016</customer_id>
+    <customer_email>fatima.smith16@example.com</customer_email>
+    <customer_name>Fatima Smith</customer_name>
+    <subject>Partnership inquiry</subject>
+    <description>We would like to discuss a partnership opportunity with your company team.</description>
+    <status>closed</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags><tag>web</tag><tag>vip</tag></tags>
+    <metadata><source>chat</source><browser>Firefox 133</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1017</customer_id>
+    <customer_email>kenji.muller17@example.com</customer_email>
+    <customer_name>Kenji Müller</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset. The login page says invalid credentials.</description>
+    <status>in_progress</status>
+    <assigned_to>agent.kim</assigned_to>
+    <tags><tag>web</tag><tag>trial</tag></tags>
+    <metadata><source>api</source><browser>Edge 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1018</customer_id>
+    <customer_email>julia.smith18@example.com</customer_email>
+    <customer_name>Julia Smith</customer_name>
+    <subject>2FA code not arriving</subject>
+    <description>The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.</description>
+    <status>resolved</status>
+    <tags><tag>web</tag></tags>
+    <metadata><source>chat</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1019</customer_id>
+    <customer_email>julia.muller19@example.com</customer_email>
+    <customer_name>Julia Müller</customer_name>
+    <subject>Password reset link expired</subject>
+    <description>The password reset link in the email expires immediately when I click it.</description>
+    <status>new</status>
+    <assigned_to>agent.kim</assigned_to>
+    <tags></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1020</customer_id>
+    <customer_email>eli.okafor20@example.com</customer_email>
+    <customer_name>Eli Okafor</customer_name>
+    <subject>App crashes on startup</subject>
+    <description>The mobile app crashes on startup with an error since the last update. Production down for our team, critical.</description>
+    <status>closed</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags></tags>
+    <metadata><source>web_form</source><browser>Firefox 133</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1021</customer_id>
+    <customer_email>ivan.garcia21@example.com</customer_email>
+    <customer_name>Ivan Garcia</customer_name>
+    <subject>Sync timeout</subject>
+    <description>Data sync keeps failing with a timeout error after 30 seconds. This is blocking our work.</description>
+    <status>resolved</status>
+    <assigned_to>agent.kim</assigned_to>
+    <tags></tags>
+    <metadata><source>api</source><browser>Firefox 133</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1022</customer_id>
+    <customer_email>george.kowalski22@example.com</customer_email>
+    <customer_name>George Kowalski</customer_name>
+    <subject>Dashboard very slow</subject>
+    <description>The reports page is slow and sometimes shows a 502 error when loading.</description>
+    <status>new</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags><tag>web</tag></tags>
+    <metadata><source>email</source><browser>Edge 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1023</customer_id>
+    <customer_email>bob.muller23@example.com</customer_email>
+    <customer_name>Bob Müller</customer_name>
+    <subject>Double charged this month</subject>
+    <description>I was double charged for my subscription this month. Please issue a refund asap.</description>
+    <status>resolved</status>
+    <tags><tag>eu</tag><tag>web</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1024</customer_id>
+    <customer_email>ivan.garcia24@example.com</customer_email>
+    <customer_name>Ivan Garcia</customer_name>
+    <subject>Need invoice with VAT</subject>
+    <description>Could you send an invoice with our VAT number for the last payment?</description>
+    <status>new</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1025</customer_id>
+    <customer_email>bob.brown25@example.com</customer_email>
+    <customer_name>Bob Brown</customer_name>
+    <subject>Question about pricing plan</subject>
+    <description>What is the price difference between the team plan and the business plan?</description>
+    <status>new</status>
+    <assigned_to>agent.patel</assigned_to>
+    <tags></tags>
+    <metadata><source>chat</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1026</customer_id>
+    <customer_email>eli.ivanova26@example.com</customer_email>
+    <customer_name>Eli Ivanova</customer_name>
+    <subject>Dark mode please</subject>
+    <description>Feature request: it would be nice to have dark mode in the web app. Just a suggestion.</description>
+    <status>new</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags><tag>eu</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1027</customer_id>
+    <customer_email>george.nguyen27@example.com</customer_email>
+    <customer_name>George Nguyen</customer_name>
+    <subject>Slack integration</subject>
+    <description>Please add integration with Slack so we get notified about new replies.</description>
+    <status>new</status>
+    <tags><tag>trial</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1028</customer_id>
+    <customer_email>lena.garcia28@example.com</customer_email>
+    <customer_name>Lena Garcia</customer_name>
+    <subject>Export to Excel</subject>
+    <description>It would help a lot if you could add support for exporting reports to Excel.</description>
+    <status>new</status>
+    <assigned_to>agent.lopez</assigned_to>
+    <tags><tag>enterprise</tag><tag>trial</tag></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>XML-1029</customer_id>
+    <customer_email>bob.brown29@example.com</customer_email>
+    <customer_name>Bob Brown</customer_name>
+    <subject>Bug: date filter ignores timezone</subject>
+    <description>Steps to reproduce: 1. open reports 2. set date filter. Expected result: local time. Actual result: UTC.</description>
+    <status>new</status>
+    <tags></tags>
+    <metadata><source>web_form</source><browser>Chrome 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+</tickets>

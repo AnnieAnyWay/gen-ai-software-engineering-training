@@ -1,0 +1,51 @@
+customer_id,customer_email,customer_name,subject,description,status,assigned_to,tags,metadata_source,metadata_browser,metadata_device_type
+CSV-1000,chen.brown0@example.com,Chen Brown,Can't access my account,I can't access my account after the password reset. The login page says invalid credentials.,closed,,vip,chat,Edge 131,mobile
+CSV-1001,kenji.rossi1@example.com,Kenji Rossi,2FA code not arriving,"The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.",closed,,,chat,Chrome 131,mobile
+CSV-1002,george.brown2@example.com,George Brown,Password reset link expired,The password reset link in the email expires immediately when I click it.,closed,,eu;web,email,Chrome 131,mobile
+CSV-1003,alice.smith3@example.com,Alice Smith,App crashes on startup,"The mobile app crashes on startup with an error since the last update. Production down for our team, critical.",new,agent.patel,,chat,Firefox 133,mobile
+CSV-1004,lena.smith4@example.com,Lena Smith,Sync timeout,Data sync keeps failing with a timeout error after 30 seconds. This is blocking our work.,waiting_customer,,eu,phone,Firefox 133,mobile
+CSV-1005,dana.garcia5@example.com,Dana Garcia,Dashboard very slow,The reports page is slow and sometimes shows a 502 error when loading.,closed,agent.lopez,vip,chat,Chrome 131,desktop
+CSV-1006,kenji.okafor6@example.com,Kenji Okafor,Double charged this month,I was double charged for my subscription this month. Please issue a refund asap.,new,agent.kim,enterprise;trial,chat,Firefox 133,mobile
+CSV-1007,eli.brown7@example.com,Eli Brown,Need invoice with VAT,Could you send an invoice with our VAT number for the last payment?,in_progress,agent.patel,trial,web_form,Edge 131,desktop
+CSV-1008,lena.rossi8@example.com,Lena Rossi,Question about pricing plan,What is the price difference between the team plan and the business plan?,in_progress,,trial,api,Chrome 131,mobile
+CSV-1009,kenji.tanaka9@example.com,Kenji Tanaka,Dark mode please,Feature request: it would be nice to have dark mode in the web app. Just a suggestion.,new,,eu;web,chat,Chrome 131,mobile
+CSV-1010,alice.okafor10@example.com,Alice Okafor,Slack integration,Please add integration with Slack so we get notified about new replies.,resolved,agent.patel,trial;eu,email,Firefox 133,tablet
+CSV-1011,dana.smith11@example.com,Dana Smith,Export to Excel,It would help a lot if you could add support for exporting reports to Excel.,closed,,trial;mobile,chat,Safari 18,tablet
+CSV-1012,fatima.ivanova12@example.com,Fatima Ivanova,Bug: date filter ignores timezone,Steps to reproduce: 1. open reports 2. set date filter. Expected result: local time. Actual result: UTC.,new,agent.patel,enterprise;vip,chat,Firefox 133,tablet
+CSV-1013,ivan.garcia13@example.com,Ivan Garcia,Regression in CSV export,Regression since v2.3. Steps to reproduce: export any report. Expected behavior: commas escaped. Minor issue.,in_progress,,web,phone,Firefox 133,tablet
+CSV-1014,george.ivanova14@example.com,George Ivanova,Cosmetic glitch in header,"Small cosmetic glitch: logo overlaps menu. To reproduce, resize the window below 800px.",closed,agent.kim,web,web_form,Safari 18,mobile
+CSV-1015,julia.smith15@example.com,Julia Smith,General question,"Hello, I just wanted to say thank you for the help last week with our onboarding.",closed,,mobile;trial,phone,Firefox 133,desktop
+CSV-1016,ivan.okafor16@example.com,Ivan Okafor,Partnership inquiry,We would like to discuss a partnership opportunity with your company team.,new,,,web_form,Edge 131,desktop
+CSV-1017,eli.garcia17@example.com,Eli Garcia,Can't access my account,I can't access my account after the password reset. The login page says invalid credentials.,new,,mobile;web,api,Chrome 131,desktop
+CSV-1018,chen.okafor18@example.com,Chen Okafor,2FA code not arriving,"The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.",waiting_customer,,web;enterprise,chat,Safari 18,mobile
+CSV-1019,hana.kowalski19@example.com,Hana Kowalski,Password reset link expired,The password reset link in the email expires immediately when I click it.,new,agent.kim,web,chat,Firefox 133,mobile
+CSV-1020,bob.okafor20@example.com,Bob Okafor,App crashes on startup,"The mobile app crashes on startup with an error since the last update. Production down for our team, critical.",resolved,agent.patel,,phone,Edge 131,desktop
+CSV-1021,dana.smith21@example.com,Dana Smith,Sync timeout,Data sync keeps failing with a timeout error after 30 seconds. This is blocking our work.,in_progress,,,email,Edge 131,tablet
+CSV-1022,ivan.rossi22@example.com,Ivan Rossi,Dashboard very slow,The reports page is slow and sometimes shows a 502 error when loading.,waiting_customer,,enterprise;trial,chat,Firefox 133,tablet
+CSV-1023,kenji.smith23@example.com,Kenji Smith,Double charged this month,I was double charged for my subscription this month. Please issue a refund asap.,in_progress,agent.patel,enterprise,chat,Chrome 131,tablet
+CSV-1024,eli.nguyen24@example.com,Eli Nguyen,Need invoice with VAT,Could you send an invoice with our VAT number for the last payment?,new,,vip,web_form,Safari 18,mobile
+CSV-1025,lena.nguyen25@example.com,Lena Nguyen,Question about pricing plan,What is the price difference between the team plan and the business plan?,in_progress,agent.patel,mobile,web_form,Chrome 131,tablet
+CSV-1026,dana.brown26@example.com,Dana Brown,Dark mode please,Feature request: it would be nice to have dark mode in the web app. Just a suggestion.,in_progress,,trial;enterprise,web_form,Edge 131,desktop
+CSV-1027,fatima.kowalski27@example.com,Fatima Kowalski,Slack integration,Please add integration with Slack so we get notified about new replies.,new,agent.patel,eu;trial,email,Edge 131,desktop
+CSV-1028,kenji.rossi28@example.com,Kenji Rossi,Export to Excel,It would help a lot if you could add support for exporting reports to Excel.,new,agent.patel,vip,api,Edge 131,mobile
+CSV-1029,alice.nguyen29@example.com,Alice Nguyen,Bug: date filter ignores timezone,Steps to reproduce: 1. open reports 2. set date filter. Expected result: local time. Actual result: UTC.,new,agent.kim,mobile;web,chat,Firefox 133,mobile
+CSV-1030,kenji.kowalski30@example.com,Kenji Kowalski,Regression in CSV export,Regression since v2.3. Steps to reproduce: export any report. Expected behavior: commas escaped. Minor issue.,closed,agent.lopez,web;trial,chat,Firefox 133,desktop
+CSV-1031,lena.smith31@example.com,Lena Smith,Cosmetic glitch in header,"Small cosmetic glitch: logo overlaps menu. To reproduce, resize the window below 800px.",new,,,email,Firefox 133,mobile
+CSV-1032,fatima.brown32@example.com,Fatima Brown,General question,"Hello, I just wanted to say thank you for the help last week with our onboarding.",waiting_customer,agent.kim,web,api,Chrome 131,mobile
+CSV-1033,dana.brown33@example.com,Dana Brown,Partnership inquiry,We would like to discuss a partnership opportunity with your company team.,closed,agent.lopez,,phone,Chrome 131,mobile
+CSV-1034,alice.rossi34@example.com,Alice Rossi,Can't access my account,I can't access my account after the password reset. The login page says invalid credentials.,new,agent.lopez,,email,Safari 18,desktop
+CSV-1035,julia.brown35@example.com,Julia Brown,2FA code not arriving,"The 2FA verification code never arrives by SMS, so I am locked out of the dashboard.",closed,agent.lopez,,phone,Firefox 133,tablet
+CSV-1036,bob.okafor36@example.com,Bob Okafor,Password reset link expired,The password reset link in the email expires immediately when I click it.,new,agent.kim,trial;vip,chat,Safari 18,desktop
+CSV-1037,alice.okafor37@example.com,Alice Okafor,App crashes on startup,"The mobile app crashes on startup with an error since the last update. Production down for our team, critical.",new,agent.patel,vip;enterprise,chat,Chrome 131,desktop
+CSV-1038,dana.garcia38@example.com,Dana Garcia,Sync timeout,Data sync keeps failing with a timeout error after 30 seconds. This is blocking our work.,closed,agent.patel,mobile,web_form,Edge 131,desktop
+CSV-1039,kenji.garcia39@example.com,Kenji Garcia,Dashboard very slow,The reports page is slow and sometimes shows a 502 error when loading.,new,,eu,phone,Safari 18,tablet
+CSV-1040,eli.ivanova40@example.com,Eli Ivanova,Double charged this month,I was double charged for my subscription this month. Please issue a refund asap.,new,,,api,Chrome 131,desktop
+CSV-1041,alice.okafor41@example.com,Alice Okafor,Need invoice with VAT,Could you send an invoice with our VAT number for the last payment?,resolved,agent.patel,eu,chat,Safari 18,mobile
+CSV-1042,bob.kowalski42@example.com,Bob Kowalski,Question about pricing plan,What is the price difference between the team plan and the business plan?,new,agent.patel,vip,api,Firefox 133,tablet
+CSV-1043,ivan.ivanova43@example.com,Ivan Ivanova,Dark mode please,Feature request: it would be nice to have dark mode in the web app. Just a suggestion.,resolved,agent.kim,mobile,phone,Firefox 133,mobile
+CSV-1044,dana.garcia44@example.com,Dana Garcia,Slack integration,Please add integration with Slack so we get notified about new replies.,new,,vip,chat,Chrome 131,tablet
+CSV-1045,julia.muller45@example.com,Julia Müller,Export to Excel,It would help a lot if you could add support for exporting reports to Excel.,new,agent.lopez,vip,api,Firefox 133,mobile
+CSV-1046,julia.okafor46@example.com,Julia Okafor,Bug: date filter ignores timezone,Steps to reproduce: 1. open reports 2. set date filter. Expected result: local time. Actual result: UTC.,new,agent.kim,,phone,Chrome 131,desktop
+CSV-1047,dana.smith47@example.com,Dana Smith,Regression in CSV export,Regression since v2.3. Steps to reproduce: export any report. Expected behavior: commas escaped. Minor issue.,closed,,vip,api,Chrome 131,tablet
+CSV-1048,bob.smith48@example.com,Bob Smith,Cosmetic glitch in header,"Small cosmetic glitch: logo overlaps menu. To reproduce, resize the window below 800px.",resolved,,web,chat,Edge 131,desktop
+CSV-1049,bob.tanaka49@example.com,Bob Tanaka,General question,"Hello, I just wanted to say thank you for the help last week with our onboarding.",closed,agent.kim,,phone,Firefox 133,desktop

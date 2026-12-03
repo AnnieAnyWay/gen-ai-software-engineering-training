@@ -65,7 +65,7 @@ async def import_tickets(
 ) -> ImportSummary:
     content = await file.read(MAX_IMPORT_BYTES + 1)
     if len(content) > MAX_IMPORT_BYTES:
-        raise HTTPException(status.HTTP_413_REQUEST_ENTITY_TOO_LARGE, "File is larger than 5 MB.")
+        raise HTTPException(status.HTTP_413_CONTENT_TOO_LARGE, "File is larger than 5 MB.")
     try:
         return svc.import_file(content, file.filename, file.content_type, auto_classify=auto_classify)
     except ImportFileError as exc:
