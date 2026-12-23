@@ -17,6 +17,50 @@ flowchart LR
   T -- "gate: tests green" --> D
 ```
 
+## Pipeline diagram
+
+```mermaid
+flowchart TD
+  CMD(["./run-pipeline.sh"]) --> ORCH["Orchestrator<br/>reads agents/*.agent.md frontmatter<br/>auto-loads skills"]
+  BC[/"bug-context.md"/] --> R
+
+  ORCH --> R["1 · Bug Researcher<br/>sonnet"]
+  R --> CR[/"codebase-research.md"/]
+  CR --> V["2 · Research Verifier<br/>opus"]
+  SK1{{"skill: research-quality-measurement"}} -.-> V
+  V --> VR[/"verified-research.md"/]
+  VR --> G1{"Gate: quality<br/>≥ ACCEPTABLE?"}
+  G1 -- "no → feedback loop" --> R
+  G1 -- yes --> P["3 · Bug Planner<br/>opus"]
+  P --> IP[/"implementation-plan.md"/]
+  IP --> F["4 · Bug Fixer<br/>sonnet"]
+  F --> FS[/"fix-summary.md + fixed src/"/]
+  FS --> G2{"Gate: npm test<br/>green?"}
+  G2 -- no --> STOP(["❌ stop"])
+  G2 -- yes --> PAR(("parallel"))
+  PAR --> S["5a · Security Verifier<br/>opus · read-only guard"]
+  PAR --> T["5b · Unit Test Generator<br/>sonnet · src/ guard"]
+  SK3{{"skill: security-severity-rubric"}} -.-> S
+  SK2{{"skill: unit-tests-FIRST"}} -.-> T
+  S --> SR[/"security-report.md"/]
+  T --> TR[/"test-report.md + tests/*.generated.test.js"/]
+  SR --> G3{"Gate: no OPEN<br/>CRITICAL/HIGH?"}
+  G3 -- "no → remediation round" --> F
+  G3 -- yes --> FIN
+  TR --> FIN{"Gate: final<br/>test suite"}
+  FIN --> DONE(["✅ pipeline-summary.md<br/>run-log.json"])
+
+  classDef opus fill:#5b3cc4,color:#fff,stroke:#3d2690
+  classDef sonnet fill:#1f6feb,color:#fff,stroke:#174ea6
+  classDef gate fill:#fff4ce,color:#000,stroke:#b58900
+  classDef file fill:#eef2f5,color:#000,stroke:#8a99a8
+  class V,P,S opus
+  class R,F,T sonnet
+  class G1,G2,G3,FIN gate
+  class BC,CR,VR,IP,FS,SR,TR file
+```
+<sub>Purple = Opus (judgement-heavy) · Blue = Sonnet (routine/tool-heavy) · Yellow = quality gates · dashed = skill injected into the agent</sub>
+
 ## Results of the committed run
 | | Before (tag `hw4-baseline`) | After pipeline |
 |---|---|---|
