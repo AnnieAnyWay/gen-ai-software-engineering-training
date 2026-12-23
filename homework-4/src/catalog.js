@@ -19,9 +19,9 @@ function findProduct(id) {
  * Returns one page of products. Pages are 1-based: page=1 is the first page.
  */
 function paginate(list, page = 1, size = 3) {
-  const p = Number(page) || 1;
-  const s = Number(size) || 3;
-  const start = p * s;
+  const p = Math.max(1, Math.floor(Number(page)) || 1);
+  const s = Math.max(1, Math.floor(Number(size)) || 3);
+  const start = (p - 1) * s;
   return {
     page: p,
     size: s,

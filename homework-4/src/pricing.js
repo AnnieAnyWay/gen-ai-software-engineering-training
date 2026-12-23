@@ -8,7 +8,7 @@ const COUPONS = { SAVE10: 10, WELCOME5: 5 };
 
 /** Round a money amount to 2 decimal places (cents). */
 function roundMoney(value) {
-  return Math.round(value * 100 / 100);
+  return Math.round((value + Number.EPSILON) * 100) / 100;
 }
 
 function lineTotal(item) {
@@ -16,7 +16,7 @@ function lineTotal(item) {
   if (!product) throw new Error(`Unknown product: ${item.productId}`);
   const qty = Number(item.quantity);
   let total = product.price * qty;
-  if (qty > BULK_THRESHOLD) {
+  if (qty >= BULK_THRESHOLD) {
     total -= (total * BULK_DISCOUNT_PERCENT) / 100;
   }
   return total;
